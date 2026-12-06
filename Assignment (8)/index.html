@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+  <link rel="icon" href="./Images/favicon.png" />
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/all.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Responsive CSS -->
+  <link rel="stylesheet" href="css/media.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container navbar-container">
+
+      <!-- Logo -->
+      <div class="logo-section">
+        <div class="logo-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+
+        <div class="logo-text">
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarIconsCollapse" aria-controls="navbarIconsCollapse" aria-expanded="false"
+        aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Dropdown -->
+      <div class="navbar-icons navbar-collapse collapse" id="navbarIconsCollapse">
+
+        <a href="#" class="navbar-icon">
+          <i class="fa-solid fa-bookmark"></i>
+          <span>Saved Recipes</span>
+        </a>
+
+        <a href="#" class="navbar-icon">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <span>Recent</span>
+        </a>
+
+        <a href="#" class="navbar-icon">
+          <i class="fa-solid fa-gear"></i>
+          <span>Settings</span>
+        </a>
+
+        <div class="profile-image">
+          <img src="./images/navbarimage.jpg" alt="Profile" />
+          <span>Profile</span>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main>
+    <section class="recipes-section">
+      <div class="container">
+        <div class="row">
+
+          <!-- Recipe card -->
+          <div class="col-12">
+            <div class="recipe-card row g-0">
+              <!-- Image Side -->
+              <div class="recipe-image-section col-12 col-lg-5">
+                <img id="recipeImage" src="" alt="" class="img-fluid w-100" />
+
+                <div class="rating-box">
+                  <i class="fa-solid fa-star"></i>
+                  <strong id="recipeRating"></strong>
+<span id="recipeReviews"></span>
+                </div>
+
+                <div class="recipe-stats">
+                  <div class="stat">
+                    <i class="fa-solid fa-clock prep"></i>
+                    <span>Prep Time</span>
+                    <strong id="prepTime"></strong>
+                  </div>
+
+                  <div class="stat">
+                    <i class="fa-solid fa-fire-burner cook"></i>
+                    <span>Cook Time</span>
+                    <strong id="cookTime"></strong>
+                  </div>
+
+                  <div class="stat">
+                    <i class="fa-solid fa-users servings"></i>
+                    <span>Servings</span>
+                    <strong id="recipeServings"></strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recipe Content -->
+              <div class="recipe-content col-12 col-lg-7">
+                <div class="recipe-header">
+                  <div class="recipe-labels">
+                    <span id="recipeDifficulty" class="difficulty"></span>
+                    <span id="recipeCategory" class="category"></span>
+                  </div>
+
+                  <div class="recipe-title-row">
+                    <div>
+                      <h2 id="recipeTitle"></h2>
+                     <p id="recipeDescription"></p>
+                    </div>
+
+                    <div class="recipe-actions">
+                      <button type="button">
+                        <i class="fa-solid fa-bookmark"></i>
+                      </button>
+
+                      <button type="button">
+                        <i class="fa-solid fa-share-nodes"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+
+                <div id="preparationWarning" class="preparation-warning">
+                  <i class="fa-solid fa-triangle-exclamation"></i>
+
+                  <div>
+                    <strong>Extended Preparation Time</strong>
+                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                  </div>
+                </div>
+
+
+
+
+
+                <!-- Tabs -->
+                <div class="recipe-tabs">
+                  <ul class="nav nav-tabs" role="tablist">
+                    <li class="nav-item">
+                      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients1" type="button">
+                        <i class="fa-solid fa-list-ul"></i>
+                        Ingredients
+                      </button>
+                    </li>
+
+                    <li class="nav-item">
+                      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions1" type="button">
+                        <i class="fa-solid fa-book-open"></i>
+                        Instructions
+                      </button>
+                    </li>
+
+                    <li class="nav-item">
+                      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition1" type="button">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        Nutrition
+                      </button>
+                    </li>
+
+                    <li class="nav-item">
+                      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips1" type="button">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Chef's Tips
+                      </button>
+                    </li>
+                  </ul>
+
+                  <div class="tab-content">
+
+                    <!-- Ingredients -->
+                    <div class="tab-pane fade show active" id="ingredients1">
+                      <div class="ingredients-box">
+                        <ul id="ingredientsList">
+                        </ul>
+                      </div>
+                    </div>
+
+                    <!-- Instructions -->
+                    <div class="tab-pane fade" id="instructions1">
+                      <div class="instructions-box">
+
+
+                        <div id="instructionsList">
+</div>
+                      </div>
+                    </div>
+
+                    <!-- Nutrition -->
+                    <div class="tab-pane fade" id="nutrition1">
+                      <div class="nutrition-box">
+                        <div class="nutrition-grid">
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon calories-icon">
+                              <i class="fa-solid fa-fire"></i>
+                            </div>
+
+                            <span>Calories</span>
+                            <strong id="recipeCalories"></strong>
+                          </div>
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon protein-icon">
+                              <i class="fa-solid fa-dumbbell"></i>
+                            </div>
+
+                            <span>Protein</span>
+                            <strong id="recipeProtein"></strong>
+                          </div>
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon carbs-icon">
+                              <i class="fa-solid fa-wheat-awn"></i>
+                            </div>
+
+                            <span>Carbohydrates</span>
+                            <strong id="recipeCarbs"></strong>
+                          </div>
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon fat-icon">
+                              <i class="fa-solid fa-droplet"></i>
+                            </div>
+
+                            <span>Fat</span>
+                            <strong id="recipeFat"></strong>
+                          </div>
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon fiber-icon">
+                              <i class="fa-solid fa-seedling"></i>
+                            </div>
+
+                            <span>Fiber</span>
+                            <strong id="recipeFiber"></strong>
+                          </div>
+
+                          <div class="nutrition-card">
+                            <div class="nutrition-icon sodium-icon">
+                              <i class="fa-solid fa-cube"></i>
+                            </div>
+
+                            <span>Sodium</span>
+                            <strong id="recipeSodium"></strong>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Chef Tips -->
+                    <div class="tab-pane fade" id="tips1">
+                      <div class="tips-box">
+
+                       <div id="tipsList">
+</div>
+
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+                <!-- Try Another Recipe -->
+                <div class="recipe-footer">
+                  <button type="button" class="try-recipe-btn" onclick="showNextRecipe()">
+                    <i class="fa-solid fa-rotate"></i>
+                    Try Another Recipe
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
